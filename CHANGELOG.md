@@ -2,6 +2,19 @@
 
 Notable changes to this portfolio. Newest first.
 
+## 2026-12-16
+
+### VibePick banner refresh
+
+- Updated the Portfolio Projects heading from "An LLM in the loop. A scorer in
+  charge." to "An LLM nominates. Real catalogues verify." to match VibePick's
+  nomination-first architecture.
+- Refreshed the VibePick banner kicker, headline and lede: one LLM call
+  interprets and nominates, the Node API verifies every nominee against TMDB,
+  Open Library and iTunes, and failed draws never cost a daily pick.
+- Updated feature points from "LLM intent → score" to "LLM interprets +
+  nominates" and "Five verified picks per draw".
+
 ## 2026-12-14
 
 ### Portfolio Projects section
